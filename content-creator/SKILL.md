@@ -5,6 +5,14 @@ description: Turn any research topic into a polished video with narration, dynam
 
 # Content Creator
 
+> **Legacy workflow — not for Arena Shorts.** This skill is the original
+> VideoDB-based pipeline (including `generate_image` / `generate_video`
+> fallbacks). For Arena, use [`../ARENA-SHORTS.md`](../ARENA-SHORTS.md)
+> instead: simple prompt → verify → real post screenshot + real reactions →
+> our take → engaging Short, with **no video generation and no AI-generated
+> images**. The generation steps below are retained only as historical
+> reference for the VideoDB workflow.
+
 ## Configuration
 
 ```

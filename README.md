@@ -42,6 +42,20 @@ You don’t control:
 
 Built on [VideoDB](https://videodb.io), enabling agents to see, hear, and understand the world.
 
+## Arena Shorts (simple-prompt workflow) — start here for Arena
+
+Give the agent one simple prompt (a topic or claim, e.g. *"Toby Fox has a kid
+now"*) and it verifies it, pulls the real post screenshot, real reactions and
+a labeled "our take", then builds an engaging vertical Short from that real
+evidence — **with no video generation and no AI-generated images anywhere**.
+Full workflow + copy-paste Arena starter prompt:
+**[`ARENA-SHORTS.md`](ARENA-SHORTS.md)** (retention/QC rules:
+[`shorts_retention_masterprompt.md`](shorts_retention_masterprompt.md)).
+
+The agents below are the original VideoDB-based workflows, kept as reference.
+They are **not** the Arena workflow and their generation steps must not be
+followed in Arena.
+
 ---
 
 ## Available Agents

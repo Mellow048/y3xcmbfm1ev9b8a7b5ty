@@ -4,6 +4,15 @@ You are editing an existing video-production repository. Your task is to upgrade
 
 **Do not rebuild the whole repository. Do not replace working tools.** First inspect the existing project and locate where its scriptwriter, scene planner, editor/renderer, and quality-control instructions live. Add this as a permanent Markdown skill in the project's existing conventions (for example, `skills/shorts-retention/SKILL.md` plus a lightweight `skills/shorts-retention/learning/` folder), then wire the relevant agents to load and enforce it automatically on every Short.
 
+> **ARENA OVERRIDE (supersedes §13 for the Arena workflow):** Follow
+> [`ARENA-SHORTS.md`](ARENA-SHORTS.md) — simple prompt → verify → pull the real
+> post screenshot + real reactions → our take → engaging Short. **No video
+> generation and no AI-generated images anywhere in this workflow**; every
+> visual is real media fetched from its source. Wherever §5.1 says "stock
+> footage", that means real stock **fetched** from a library/source — never
+> generated. §13's `skills/shorts-retention/` build-out is the older
+> repo-integration path and is not required for Arena use.
+
 ---
 
 ## TARGET PERFORMANCE BENCHMARKS
